@@ -1,0 +1,14 @@
+# Calculator app
+
+> A placeholder repository for a calculator app. It holds no code yet.
+
+A placeholder repository for a calculator app. Only a README exists today.
+
+## Docs
+
+- [README.md](README.md)
+- [AGENTS.md](AGENTS.md): how AI agents work in this repository, and the rule that every app ships with an MCP server
+
+## MCP server
+
+None yet. It arrives with the first runnable app code, as AGENTS.md says.
